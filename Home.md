@@ -3,10 +3,9 @@ Well hello!
 Today I will teach you how to become a trillionaire in 5 easy steps.
 1. Make sure you are beautiful (Natural or with make up)
 2. Marry a rich old man
-3. Let him put everything in your name
-4. Kill em
-5. take everything and run away.
-
+3. Care for him so he'll put everything in your name
+4. He won't stay alive for long but keep your own health good
+5. When he dies there you go. You're a trillionaire
 Or
 1. Rob all the banks
 2. Tadaaa
